@@ -17,3 +17,4 @@ go run ./cmd/trace            # the tables
 3. [stacks](stacks/README.md): brackets, a sorted stack, a queue from two stacks, a time window
 4. [lists](lists/README.md): reverse, middle, cycle, merge
 5. [search](search/README.md): binary search, lower bound, search over the answer
+6. [sorting](sorting/README.md): insertion, merge, quick, counting
