@@ -20,3 +20,4 @@ go run ./cmd/trace            # the tables
 6. [sorting](sorting/README.md): insertion, merge, quick, counting
 7. [backtracking](backtracking/README.md): recursion, subsets, permutations, n-queens
 8. [trees](trees/README.md): traversals, depth, binary search tree, validation
+9. [heaps](heaps/README.md): min-heap, top k, merge k lists, running median
