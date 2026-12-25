@@ -18,3 +18,4 @@ go run ./cmd/trace            # the tables
 4. [lists](lists/README.md): reverse, middle, cycle, merge
 5. [search](search/README.md): binary search, lower bound, search over the answer
 6. [sorting](sorting/README.md): insertion, merge, quick, counting
+7. [backtracking](backtracking/README.md): recursion, subsets, permutations, n-queens
