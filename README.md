@@ -13,3 +13,4 @@ go run ./cmd/trace            # the tables
 ```
 
 1. [arrays](arrays/README.md): two pointers, slow and fast pointers, sliding window, Kadane
+2. [hashing](hashing/README.md): two sum with a map, sets, grouping keys, counting, prefix sums
