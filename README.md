@@ -22,3 +22,4 @@ go run ./cmd/trace            # the tables
 8. [trees](trees/README.md): traversals, depth, binary search tree, validation
 9. [heaps](heaps/README.md): min-heap, top k, merge k lists, running median
 10. [graphs](graphs/README.md): islands, maze shortest path, Dijkstra, topological order
+11. [dp](dp/README.md): stairs, fewest coins, longest common subsequence, knapsack
