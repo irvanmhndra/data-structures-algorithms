@@ -24,3 +24,4 @@ go run ./cmd/trace            # the tables
 10. [graphs](graphs/README.md): islands, maze shortest path, Dijkstra, topological order
 11. [dp](dp/README.md): stairs, fewest coins, longest common subsequence, knapsack
 12. [tries](tries/README.md): prefix tree, autocomplete, shortest root (bonus)
+13. [unionfind](unionfind/README.md): disjoint sets, redundant connection, Kruskal (bonus)
