@@ -25,3 +25,4 @@ go run ./cmd/trace            # the tables
 11. [dp](dp/README.md): stairs, fewest coins, longest common subsequence, knapsack
 12. [tries](tries/README.md): prefix tree, autocomplete, shortest root (bonus)
 13. [unionfind](unionfind/README.md): disjoint sets, redundant connection, Kruskal (bonus)
+14. [greedy](greedy/README.md): merge intervals, meeting rooms, most meetings, prefix sums (bonus)
