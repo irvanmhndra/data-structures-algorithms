@@ -1,0 +1,15 @@
+# Algorithms
+
+Code for the data structures and algorithms series on irvanmahendra.com.
+Each folder is one part, a Go module with tests that compare every fast
+version with a slow, obvious one, and a `cmd/trace` program that prints the
+step-by-step tables of the article from a real run.
+
+```bash
+cd arrays
+go test ./...                 # correctness against brute force
+go test -run Growth -v ./...  # how the times grow
+go run ./cmd/trace            # the tables
+```
+
+1. [arrays](arrays/README.md): two pointers, slow and fast pointers, sliding window, Kadane
